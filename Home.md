@@ -10,4 +10,4 @@ This is a test Wiki page.
 
 * Bullet after Line
 
-Link to Child Page: [[Child Page|This is the Child Page]]
+Link to Child Page: [[This is the Child Page|Child Page]]
