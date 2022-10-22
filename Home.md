@@ -9,3 +9,5 @@ This is a test Wiki page.
 ---
 
 * Bullet after Line
+
+Link to Child Page: [Child Page](Child Page)
